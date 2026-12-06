@@ -1,4 +1,12 @@
-# Smart Industry ERP
+﻿# Smart Industry ERP
+
+![Automated Tests](https://github.com/Josiani1111/smart-industry-erp/actions/workflows/tests.yml/badge.svg)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Tests](https://img.shields.io/badge/Tests-17%20Passed-brightgreen)
+![Coverage](https://img.shields.io/badge/Product%20Service%20Coverage-100%25-brightgreen)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+
 
 ## Project Overview
 
@@ -83,7 +91,7 @@ The system is designed around real manufacturing requirements:
 - [ ] PostgreSQL integration
 - [ ] REST API development
 - [ ] React frontend
-- [ ] GitHub Actions CI/CD
+- [x] GitHub Actions - Continuous Integration (CI)
 - [ ] Demand forecasting with Machine Learning
 - [ ] Business Intelligence dashboards
 
