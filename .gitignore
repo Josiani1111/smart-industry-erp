@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Compiled files
+dist/
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.pgpass
+
+# Test coverage
+coverage/
+
+# Logs
+*.log
+
+# IDE and operating system
+.vscode/
+.DS_Store
+Thumbs.db
